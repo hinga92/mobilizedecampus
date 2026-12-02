@@ -191,6 +191,33 @@ nav .menu{display:none;background:transparent;color:#fff;border:2px solid rgba(2
 .flist b{font-size:16px}.flist span{font-size:15px;color:var(--soft)}
 .founder .btn.o{color:light-dark(#0f5a36,#7fd3a0);border-color:light-dark(#0f5a36,#7fd3a0)}
 @media(max-width:760px){.fgrid,.fcols{grid-template-columns:minmax(0,1fr)}.fphoto{max-width:200px}}
+.ckpath{list-style:none;padding:0;margin:18px 0 0;display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px}
+.ckpath li{background:var(--field);border:1px solid var(--line);border-radius:14px;padding:12px 10px;display:flex;flex-direction:column;gap:2px;position:relative}
+.ckpath li.van{border:2px solid var(--sun);background:color-mix(in srgb,var(--sun) 12%,var(--field))}
+.ckpath .ck-e{font-size:26px;line-height:1}
+.ckpath b{font:700 15px/1.2 Outfit,sans-serif;margin-top:6px}
+.ckpath li>span:last-child{font-size:13px;color:var(--soft)}
+.vankey{display:inline-block;width:12px;height:12px;border-radius:3px;border:2px solid var(--sun);background:color-mix(in srgb,var(--sun) 25%,transparent);vertical-align:-1px;margin-right:4px}
+.ckgrid{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:32px;margin-top:24px;align-items:start}
+.cklevels{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:8px}
+.cklevels li{display:flex;flex-direction:column;padding:10px 14px;border-radius:12px;background:var(--panel);border:1px solid var(--line)}
+.cklevels span{color:var(--soft);font-size:16px}
+.ckcta{background:var(--green);color:#fff;border-radius:20px;padding:24px;text-align:center}
+.ckcta-t{font:800 24px Outfit,sans-serif}
+.ckcta p{color:#e3f1e8}.ckcta .src{color:#cfe7d8}
+.btn.big{font-size:19px;padding:15px 26px;margin:6px 0 4px}
+.qr{margin:14px auto 0;display:flex;flex-direction:column;align-items:center;gap:6px}
+.qr img{background:#fff;border-radius:12px;padding:8px;width:160px;height:160px;box-shadow:0 2px 0 rgba(0,0,0,.15)}
+.qr figcaption{font-size:14px;line-height:1.35}
+.qr.sm img{width:120px;height:120px}
+.qrrow{display:flex;gap:16px;flex-wrap:wrap;margin-top:12px}.qrrow .qr{margin:0}.qrrow figcaption{color:var(--soft)}
+.qr.share{flex-direction:row;align-items:center;gap:14px;margin:20px 0 0;text-align:left}
+.qr.share img{width:120px;height:120px;flex:none}
+.qr.share figcaption{color:var(--soft);font-size:15px}
+.qr.share.light figcaption{color:#e3f1e8}
+.ctaside{display:flex;flex-direction:column;gap:6px;align-items:flex-start}
+@media(max-width:1000px){.ckpath{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media(max-width:760px){.ckgrid{grid-template-columns:minmax(0,1fr)}.ckpath{grid-template-columns:repeat(2,minmax(0,1fr))}.qr.share img,.qrrow .qr img{width:100px;height:100px}}
 </style>
 </head>
 <body>
@@ -295,6 +322,10 @@ nav .menu{display:none;background:transparent;color:#fff;border:2px solid rgba(2
     <p><b>Learning Gate powers Mobilized e-Campus.</b> Families can use it at home too.</p>
     <div class="btns"><a class="btn g" id="getApp" href="https://learninggate.app/" target="_blank" rel="noopener">Get the app</a></div>
     <p class="src" style="margin:8px 0 0">Free beta now: <a href="https://learninggate.app/" target="_blank" rel="noopener">Learning Gate website</a> · <a href="https://testflight.apple.com/join/ef1TUVPk" target="_blank" rel="noopener">iPad and iPhone (TestFlight)</a> · Google Play coming soon</p>
+    <div class="qrrow">
+     <figure class="qr sm"><img src="img/qr/learninggate.svg" alt="QR code linking to learninggate.app" width="120" height="120"><figcaption>learninggate.app</figcaption></figure>
+     <figure class="qr sm"><img src="img/qr/testflight.svg" alt="QR code linking to the Learning Gate iPad and iPhone beta on TestFlight" width="120" height="120"><figcaption>iPad and iPhone beta</figcaption></figure>
+    </div>
    </div>
   </div>
   <div>
@@ -405,8 +436,44 @@ nav .menu{display:none;background:transparent;color:#fff;border:2px solid rgba(2
 
 <section class="band" id="codekid" style="padding-top:0">
  <div class="wrap">
-  <h2>Code Kid Academy materials</h2>
-  <p style="max-width:44em">Alongside Learning Gate, visits can include <a href="https://hinga92.github.io/CodeKids-academy/" target="_blank" rel="noopener">CodeKids Academy</a>, our free coding path that takes children from unplugged logic games to building their own apps in seven stages, mapped to the CSTA K–12 computer science standards.</p>
+  <h2>CodeKids Academy: from logic games to real apps</h2>
+  <p class="lead" style="max-width:46em">Alongside Learning Gate, visits can include <b>CodeKids Academy</b>, our free coding path. Children grow through <b>seven stages</b>, from games played on the classroom floor to building their own apps, with <b>42 milestones mapped to the CSTA K–12 computer science standards</b>.</p>
+  <ol class="ckpath" aria-label="The seven CodeKids Academy stages">
+   <li class="van"><span class="ck-e">🌱</span><b>Unplugged logic</b><span>ages 5–6</span></li>
+   <li class="van"><span class="ck-e">🎮</span><b>Block coding</b><span>ages 6–7</span></li>
+   <li class="van"><span class="ck-e">🐱</span><b>Visual programming</b><span>ages 7–9</span></li>
+   <li class="van"><span class="ck-e">🐍</span><b>First real code</b><span>ages 9–11</span></li>
+   <li><span class="ck-e">🌐</span><b>Web and apps</b><span>ages 11–13</span></li>
+   <li><span class="ck-e">⚙️</span><b>APIs and automation</b><span>ages 13–15</span></li>
+   <li><span class="ck-e">🤖</span><b>AI and professional</b><span>ages 15–18+</span></li>
+  </ol>
+  <p class="src" style="margin-top:8px"><span class="vankey"></span> Stages 1–4 match the K–5 children on the van. The later stages keep the path open as they grow.</p>
+  <div class="ckgrid">
+   <div>
+    <h3>Three levels in every stage</h3>
+    <ul class="cklevels">
+     <li><b>🧭 Explorer</b><span>Try it with help: a first meeting with the idea.</span></li>
+     <li><b>🔧 Builder</b><span>Do it on your own: build it and fix your own mistakes.</span></li>
+     <li><b>🚀 Creator</b><span>Make something original, test it with others, and explain it.</span></li>
+    </ul>
+    <h3 style="margin-top:20px">What children and teachers get</h3>
+    <ul class="ticks">
+     <li>21 guided projects, each with clear steps and a “done when” check</li>
+     <li>“Watch and Do” narrated guides for children under 10</li>
+     <li>A printable unplugged pack (arrow cards, mazes, worksheets) for classrooms without screens</li>
+     <li>Badges, a progress dashboard and printable reports for parents and teachers</li>
+     <li>Private by design: progress stays on the device, it works offline, and there are no accounts</li>
+    </ul>
+   </div>
+   <div class="ckcta">
+    <div class="ckcta-t">Explore CodeKids Academy</div>
+    <p>Free, in any browser, on any device.</p>
+    <a class="btn y big" href="https://hinga92.github.io/CodeKids-academy/" target="_blank" rel="noopener">Open CodeKids Academy →</a>
+    <figure class="qr"><img src="img/qr/codekids.svg" alt="QR code linking to CodeKids Academy" width="160" height="160"><figcaption>Scan to open on a phone or tablet</figcaption></figure>
+    <p class="src" style="margin:6px 0 0;word-break:break-all">hinga92.github.io/CodeKids-academy</p>
+   </div>
+  </div>
+  <h3 style="margin:28px 0 10px">On a van visit</h3>
   <div class="cards">
    <div class="card"><h3>Unplugged logic games</h3><p>Sequencing, patterns and simple instructions children act out before they touch a screen, such as guiding a classmate through a floor maze with arrow cards.</p></div>
    <div class="card"><h3>Block coding on tablets</h3><p>Drag-and-drop puzzles that move a character, building the idea of a program step by step, such as steering a character to a goal.</p></div>
@@ -501,6 +568,7 @@ nav .menu{display:none;background:transparent;color:#fff;border:2px solid rgba(2
    <p class="lead">Help put the first truck on the road.</p>
    <p>We need people in Nakuru and anywhere online. Volunteers who work with children are background-checked first. Tell us what you can do and Simon will be in touch.</p>
    <ul class="ticks"><li>Teachers and teaching assistants in Nakuru County</li><li>Tech volunteers to set up and maintain devices</li><li>Curriculum writers adapting lessons to the CBC</li><li>Fundraisers, grant writers and sponsors</li><li>Drivers and logistics help</li></ul>
+   <figure class="qr share"><img src="img/qr/volunteer.svg" alt="QR code linking to the volunteer sign-up" width="140" height="140"><figcaption><b>Know someone who could help?</b><br>Let them scan this to open the sign-up form.</figcaption></figure>
   </div>
   <form id="vform" novalidate>
    <div class="row">
@@ -544,7 +612,7 @@ nav .menu{display:none;background:transparent;color:#fff;border:2px solid rgba(2
 <section class="band cta">
  <div class="wrap">
   <div><h2>One van. Fifty tablets. Thousands of first lessons.</h2><p style="color:#e3f1e8">Help us launch the Nakuru County pilot.</p></div>
-  <div class="btns"><a class="btn y" href="#volunteer">Volunteer</a><a class="btn o" href="#donate">Support the pilot</a></div>
+  <div class="ctaside"><div class="btns"><a class="btn y" href="#volunteer">Volunteer</a><a class="btn o" href="#donate">Support the pilot</a></div><figure class="qr share light"><img src="img/qr/site.svg" alt="QR code linking to mobilizedecampus.org" width="120" height="120"><figcaption>Scan to share this page</figcaption></figure></div>
  </div>
 </section>
 
