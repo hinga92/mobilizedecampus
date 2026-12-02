@@ -1,0 +1,568 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Mobilized e-Campus – a classroom of tablets that drives to the children</title>
+<meta name="description" content="A planned van with 50 learning devices running the free Learning Gate app, visiting rural primary schools in Nakuru County, Kenya. Volunteer or help us launch the pilot.">
+<link rel="canonical" href="https://mobilizedecampus.org/">
+<meta property="og:title" content="Mobilized e-Campus">
+<meta property="og:description" content="A classroom of tablets that drives to the children of rural Nakuru County, Kenya.">
+<meta property="og:image" content="https://mobilizedecampus.org/img/hero-children.jpg">
+<meta property="og:url" content="https://mobilizedecampus.org/">
+<meta name="theme-color" content="#0f5a36">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, warm and hopeful but credible to donors
+   IDEA a school visit day: the truck arrives in a Nakuru village and the lessons come out of the cabinets
+   PICTURE wide illustrated scene: truck with open tablet cabinet beside a rural school, acacia, Menengai hills
+   COLOUR white ground, acacia green fields, red-earth murram, sunshine yellow accent
+   TYPE Outfit 800 display + Atkinson Hyperlegible text
+   LAYOUT laptop: title and asks across the top, scene full-bleed beneath; phone: title, scene, buttons */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1a12);--ink:light-dark(#14201a,#eef3ef);--soft:light-dark(#4a5a51,#a9bcb0);--green:light-dark(#0f5a36,#1f7a4c);--greenInk:#ffffff;--earth:light-dark(#b5441b,#e0703f);--sun:#f5b700;--panel:light-dark(#f2f6f3,#12261b);--line:light-dark(#d6e0da,#24402f);--field:light-dark(#ffffff,#0f2118)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Atkinson Hyperlegible",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Outfit,system-ui,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+h1{font-size:clamp(36px,5.4vw,64px);font-weight:800}
+h2{font-size:clamp(28px,3.6vw,42px);font-weight:800;margin-bottom:.4em}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.draft{background:var(--sun);color:#1a1300;font-size:14px;padding:8px max(5vw,16px);text-align:left}
+.ph{display:inline-block;font-size:12px;font-weight:700;background:color-mix(in srgb,var(--sun) 35%,transparent);color:var(--ink);border:1px dashed color-mix(in srgb,var(--earth) 70%,transparent);border-radius:4px;padding:0 5px;margin-left:4px;vertical-align:middle;white-space:nowrap;font-family:"Atkinson Hyperlegible",sans-serif;letter-spacing:0;line-height:1.6}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--green);color:var(--greenInk);padding:10px max(5vw,16px)}
+nav .wrap{display:flex;gap:6px 18px;flex-wrap:wrap;align-items:center}
+nav b{font-family:Outfit;font-size:19px;margin-right:auto}
+nav a{text-decoration:none;font-size:15px;opacity:.92}
+nav a:hover{opacity:1;text-decoration:underline}
+nav .give{background:var(--sun);color:#1a1300;padding:6px 14px;border-radius:999px;font-weight:700;opacity:1}
+.hero{background:var(--green);color:var(--greenInk);padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 48px;align-items:end}
+.hero p{font-size:19px;max-width:36em;color:#e3f1e8}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;font:700 16px Outfit,sans-serif;padding:12px 22px;border-radius:999px;text-decoration:none;border:2px solid transparent;cursor:pointer}
+.btn.y{background:var(--sun);color:#1a1300}
+.btn.o{border-color:currentColor;color:inherit;background:transparent}
+.btn:hover{filter:brightness(1.06)}
+.btn.g{background:var(--green);color:#fff}
+.getapp{margin-top:20px;padding:16px 18px;border-radius:14px;background:var(--panel);border:1px solid var(--line)}
+.getapp p{margin:0 0 10px}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--sun);outline-offset:2px}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px 16px}
+.facts div{border-top:2px solid rgba(255,255,255,.35);padding-top:8px}
+.facts strong{display:block;font:800 clamp(26px,3vw,38px) Outfit;color:var(--sun)}
+.facts span{font-size:14px;color:#d4e8db}
+.scene{position:relative;height:clamp(240px,36vw,470px);margin-top:28px;margin-left:calc(-1*max(5vw,16px));margin-right:calc(-1*max(5vw,16px))}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px;align-items:start}
+.lead{font-size:20px}
+.route{padding-bottom:clamp(24px,3vw,40px)}
+.route-pic{margin:20px 0 0;border-radius:18px;overflow:hidden;margin-left:0;margin-right:0}
+.legs{list-style:none;padding:0;margin:16px 0 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;counter-reset:leg}
+.legs li{counter-increment:leg;border-top:4px solid var(--green);padding-top:10px;display:flex;flex-direction:column;gap:4px}
+.legs li b{font:700 18px Outfit}
+.legs li b::before{content:counter(leg) ". ";color:var(--earth)}
+.legs li span{color:var(--soft);font-size:16px}
+@media(max-width:760px){.legs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero-pic{margin:28px 0 0}
+.hero-pic img{display:block;width:100%;height:clamp(260px,44vw,600px);object-fit:cover;object-position:50% 65%;border-radius:18px 18px 0 0}
+.hero-pic figcaption{font-size:14px;color:#d4e8db;padding:10px 0 18px}
+.sig{font-weight:700}
+.pull{margin:24px 0 0;padding:24px;background:var(--panel);border-left:6px solid var(--earth);border-radius:0 14px 14px 0;font:800 clamp(22px,2.4vw,28px)/1.25 Outfit;letter-spacing:-.01em}
+.visit{background:var(--panel)}
+.steps{display:flex;gap:12px;flex-wrap:wrap}
+.step{flex:1 1 220px;display:flex;flex-direction:column;gap:6px}
+.step .bar{display:flex;color:#fff;font:700 15px Outfit;padding:8px 12px;border-radius:999px;width:fit-content;min-width:90px}
+.step p{color:var(--soft);font-size:16px;margin:0}
+.promise{margin:22px 0 0;padding:14px 18px;border:2px dashed var(--earth);border-radius:12px;background:var(--field)}
+.try{margin-top:16px;padding:20px;border-radius:14px;background:var(--field);border:1px solid var(--line)}
+.trylab{font-weight:700;color:var(--green);font-size:15px;margin-bottom:4px}
+.opts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.opts button{font:700 18px Outfit;padding:14px;border-radius:12px;border:2px solid var(--line);background:var(--panel);color:var(--ink);cursor:pointer}
+.opts button.right{border-color:var(--green);background:color-mix(in srgb,var(--green) 18%,var(--field))}
+.opts button.wrong{border-color:var(--earth)}
+#tryMsg{margin:10px 0 0;font-weight:700;min-height:1.6em}
+.art{width:100%;border-radius:16px;display:block}
+ul.qs{list-style:none;padding:0;margin:0 0 1em;display:grid;gap:8px}
+ul.qs li{padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--panel);font-weight:700}
+ul.qs li::before{content:"? ";color:var(--earth)}
+.stem{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:24px 40px;margin-top:24px;padding:24px;border-radius:16px;background:var(--green);color:#fff}
+.stem p{color:#e3f1e8}
+.stemlist{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px 24px}
+.stemlist li{border-top:1px solid rgba(255,255,255,.25);padding-top:8px;display:flex;flex-direction:column}
+.stemlist b{font:700 17px Outfit;color:var(--sun)}
+.stemlist span{font-size:15px;color:#d4e8db}
+@media(max-width:760px){.stem{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:420px){.stemlist{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:761px){#app .two>div:last-child{position:sticky;top:80px}}
+.pgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.pcard{background:var(--field);border:1px solid var(--line);border-top:5px solid var(--green);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px}
+.pcard:nth-child(2){border-top-color:var(--sun)}.pcard:nth-child(3){border-top-color:var(--earth)}.pcard:nth-child(4){border-top-color:#2a6fb0}
+.prole{font-size:14px;font-weight:700;color:var(--soft)}
+.pcard p{color:var(--soft);font-size:16px;margin:0}
+@media(max-width:1000px){.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.pgrid{grid-template-columns:minmax(0,1fr)}}
+.vision{background:var(--earth);color:#fff}
+.vision blockquote{margin:0;font:800 clamp(26px,3.6vw,44px)/1.15 Outfit;letter-spacing:-.02em;max-width:22em}
+.vision p{color:#ffe9df;margin-top:1em;max-width:44em}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card p{color:var(--soft);font-size:16px;margin:.4em 0 0}
+.tablet{background:#1b1f1d;border-radius:26px;padding:14px;max-width:560px;margin:0 auto;box-shadow:0 2px 0 #000}
+.shot{display:block;width:100%;aspect-ratio:1180/820;object-fit:cover;border-radius:12px;background:#fff8ec}
+.thumbs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;max-width:560px;margin:10px auto 0}
+.thumbs button{font:inherit;font-size:13px;color:var(--soft);background:none;border:2px solid transparent;border-radius:10px;padding:3px;cursor:pointer;text-align:center}
+.thumbs button[aria-pressed=true]{border-color:var(--green);color:var(--ink)}
+.thumbs img{display:block;width:100%;aspect-ratio:1180/820;object-fit:cover;border-radius:6px}
+.screen{background:#fff;color:#14201a;border-radius:16px;overflow:hidden;font-size:14px}
+.screen .bar{background:var(--sun);padding:10px 14px;font:700 15px Outfit;display:flex;justify-content:space-between}
+.screen .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:12px}
+.screen .grid div{border-radius:10px;padding:10px 8px;font-weight:700;color:#fff;min-height:70px;display:flex;align-items:flex-end}
+.screen .q{padding:0 12px 14px}
+.screen .q div{background:#eef5f0;border-radius:10px;padding:10px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+.screen .q span{background:#fff;border:2px solid #0f5a36;border-radius:8px;padding:4px 12px;font-weight:700}
+.cap{font-size:14px;color:var(--soft);text-align:center;margin-top:10px}
+ul.ticks{list-style:none;padding:0;margin:0}
+ul.ticks li{padding:8px 0 8px 30px;position:relative;border-bottom:1px solid var(--line)}
+ul.ticks li::before{content:"";position:absolute;left:4px;top:15px;width:12px;height:7px;border-left:3px solid var(--green);border-bottom:3px solid var(--green);transform:rotate(-45deg)}
+.stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.stat strong{display:block;font:800 clamp(32px,4vw,48px)/1 Outfit;color:var(--earth)}
+.stat p{font-size:15px;margin:.5em 0 0}
+.src{font-size:13px;color:var(--soft)}
+.calc{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:center}
+.ctl label{display:flex;justify-content:space-between;font-weight:700;margin-top:14px;gap:12px}
+.ctl output{font-variant-numeric:tabular-nums;color:var(--earth)}
+input[type=range]{width:100%;accent-color:var(--green);height:32px}
+.result{background:var(--green);color:#fff;border-radius:18px;padding:24px}
+.result strong{display:block;font:800 clamp(48px,7vw,84px)/1 Outfit;color:var(--sun)}
+.dots{display:flex;flex-wrap:wrap;gap:3px;margin-top:16px}
+.dots i{width:9px;height:9px;border-radius:50%;background:#bfe3cd}
+.dots i.k{background:var(--sun)}
+.wish{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.wish .card{display:flex;flex-direction:column;gap:6px}
+.wish .cost{font:800 22px Outfit;color:var(--earth);margin-top:auto;padding-top:8px}
+.give-band{background:var(--panel)}
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:8px}
+.tier{background:var(--field);border:2px solid var(--line);border-radius:14px;padding:16px;text-align:left;font:inherit;color:inherit;cursor:pointer}
+.tier[aria-pressed=true]{border-color:var(--green);box-shadow:inset 0 0 0 1px var(--green)}
+.tier b{display:block;font:800 30px Outfit}
+.tier span{font-size:15px;color:var(--soft)}
+.note{margin-top:14px;padding:12px 16px;border-left:4px solid var(--sun);background:var(--field);border-radius:6px}
+form .row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+form label{display:block;font-weight:700;font-size:15px;margin-top:12px}
+input,select,textarea{width:100%;font:16px "Atkinson Hyperlegible",sans-serif;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--field);color:var(--ink);margin-top:4px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:6px}
+.chips label{display:flex;align-items:center;gap:6px;font-weight:400;margin:0;border:1.5px solid var(--line);border-radius:999px;padding:6px 12px;cursor:pointer;background:var(--field)}
+.chips input{width:auto;margin:0;accent-color:var(--green)}
+#vmsg{margin-top:12px;font-weight:700}
+.admin{margin-top:28px;overflow-x:auto}
+.admin table{width:100%;border-collapse:collapse;font-size:15px}
+.admin th,.admin td{text-align:left;padding:8px;border-bottom:1px solid var(--line);vertical-align:top}
+.cta{background:var(--green);color:#fff}
+.cta .wrap{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:24px;align-items:center}
+footer{background:#0a1c12;color:#c6d8cc;font-size:15px}
+footer .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+footer h3{color:#fff;margin-bottom:6px}
+@media(max-width:900px){.cards,.wish{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.stats,.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){.hero .top,.two,.calc,.cta .wrap,footer .wrap{grid-template-columns:minmax(0,1fr)}nav .links{display:none}}
+@media(max-width:600px){.cards,.wish,form .row{grid-template-columns:minmax(0,1fr)}.facts{grid-template-columns:repeat(2,minmax(0,1fr))}.facts span{font-size:13px}.opts{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:no-preference){#truck{transform:translateX(-260px);transition:transform 1.8s cubic-bezier(.2,.7,.2,1)}.route-pic.go #truck{transform:none}@keyframes roll{from{transform:translateX(-220px)}to{transform:none}}}
+nav .links{display:flex;gap:18px;flex-wrap:wrap}
+nav .menu{display:none;background:transparent;color:#fff;border:2px solid rgba(255,255,255,.5);border-radius:999px;padding:5px 14px;font:700 15px Outfit,sans-serif;cursor:pointer}
+@media(max-width:760px){nav .menu{display:inline-block}nav .links{display:none!important;width:100%;flex-direction:column;gap:0;padding:6px 0}nav .links.open{display:flex!important}nav .links a{padding:10px 2px;border-top:1px solid rgba(255,255,255,.15)}}
+.hp{position:absolute!important;left:-9999px!important;width:1px;height:1px;overflow:hidden}
+.artfig{margin:0;position:relative}.artfig figcaption{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.5);color:#fff;font-size:12px;padding:2px 10px;border-radius:999px}
+[data-act][hidden]{display:none!important}
+#vmsg.ok{color:var(--green)}#vmsg.err{color:var(--earth)}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap"><b>Mobilized e-Campus</b><button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button><span class="links" id="navLinks"><a href="#story">Story</a><a href="#route">The route</a><a href="#visit">A visit</a><a href="#app">Learning Gate</a><a href="#impact">Impact</a><a href="#wishlist">Wish list</a><a href="#partners">Partners</a><a href="#volunteer">Volunteer</a></span><a class="give" href="#volunteer">Get involved</a></div></nav>
+
+<header class="band hero">
+ <div class="wrap">
+  <div class="top">
+   <div>
+    <h1>A classroom of tablets that drives to the children</h1>
+    <p>Mobilized e-Campus is a planned van with 50 charged, locked and ready learning devices, loaded with the free Learning Gate app, that will visit rural primary schools in Nakuru County, Kenya. Accessible e-learning technology for all.</p>
+    <div class="btns"><a class="btn y" href="#volunteer">Volunteer</a><a class="btn o" href="#donate">Support the pilot</a></div>
+   </div>
+   <div class="facts">
+    <div><strong>50</strong><span>devices in the van</span></div>
+    <div><strong>10</strong><span>schools in the planned pilot</span></div>
+    <div><strong>K–5</strong><span>kindergarten to Grade 5</span></div>
+    <div><strong>2 wks</strong><span>a lesson for every class, every two weeks</span></div>
+   </div>
+  </div>
+  <figure class="hero-pic"><img src="img/hero-children.jpg" alt="Watercolour: children kneel in a row on red earth holding tablets, a teacher beside them, the white van parked by a village school under acacia trees"><figcaption>Illustration: the mobile classroom arrives. 50 devices, one van, and a class full of first-time tablet users.</figcaption></figure>
+ </div>
+</header>
+
+<section class="band" id="story">
+ <div class="wrap two">
+  <div>
+   <h2>Where I started</h2>
+   <p>I went to school in a rural village in Kenya. Our classroom had a mud floor. There were no proper walls, and no proper windows. We learned anyway, but the world beyond our village stayed far away.</p>
+   <p>That same classroom is still standing today, and in many ways nothing has changed. Most of the children who sit there now have <b>never seen a computer and never touched a tablet</b>. Not because they lack curiosity, but because no one has ever brought one to them.</p>
+   <p>I built the Learning Gate app first for my own daughter, so learning would feel like play. Now I want to carry that same feeling home, to the children sitting where I once sat.</p>
+   <p class="sig">Simon Hinga, founder and lead educator</p>
+   <blockquote class="pull">“These children are not behind because they cannot learn. They are behind because the tools never reached them.”</blockquote>
+  </div>
+  <div>
+   <h3 style="margin:0 0 8px;font-size:clamp(24px,2.6vw,30px)">Why a classroom on wheels</h3>
+   <p>In many rural villages, families are still meeting basic needs. A tablet for a five-year-old is not a realistic purchase, so children miss the early, playful exposure to technology that city children take for granted.</p>
+   <p>Most rural schools cannot afford a computer lab. The few that have devices rarely have free access to rich learning apps built for young children.</p>
+   <p>So instead of asking every school to build a lab, we bring one. A program manager in Kenya will keep 50 devices updated, charged, and locked in cabinets inside a van. In the planned pilot, the van will visit ten schools in Nakuru County on a set route, so every class can count on a lesson every two weeks.</p>
+   <p>Nakuru County is investing in its early-childhood (ECDE) centres. Mobilized e-Campus aims to carry digital learning on from there, bringing Kindergarten to Grade 5 lessons to the same children as they move into primary school.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band vision" id="vision">
+ <div class="wrap">
+  <blockquote>Every child in rural Kenya should meet technology as a friend that helps them learn.</blockquote>
+  <p><b>Mission:</b> accessible e-learning technology for all. We start with one van and one county, measure what children learn, and grow to more counties when the model works.<span data-act> Learning Gate is already travelling further: it is being offered free to ACT Academy, a community-based organisation in Cameroon.</span></p>
+ </div>
+</section>
+
+<section class="band" id="app">
+ <div class="wrap two">
+  <div>
+   <h2>Learning Gate, free for every child on the van</h2>
+   <p>Learning Gate is a family learning app with lessons from Kindergarten to Grade 5, with more resources on the way and being adapted to Kenya’s Competency Based Curriculum.</p>
+   <ul class="ticks">
+    <li>In beta now on iPad, iPhone and Android tablets, with a version that runs in any web browser; a desktop version for laptops is planned</li>
+    <li>Kindergarten to Grade 5 materials already written</li>
+    <li>Free version installed on every e-Campus device</li>
+    <li>Every question and story is read aloud, so pre-readers can learn too, and an owl friend grows as children learn</li>
+    <li>Maths, reading, writing, science, social studies and art, with challenges and trophies that keep children coming back</li>
+    <li>A daily feelings check-in, and progress reports for parents</li>
+    <li>Published under our own developer account on Apple, with Google Play next, so updates reach the van quickly</li>
+    <li>Works offline on each device, so lessons run with no internet at the school</li>
+   </ul>
+   <div class="getapp">
+    <p><b>Learning Gate powers Mobilized e-Campus.</b> Families can use it at home too.</p>
+    <div class="btns"><a class="btn g" id="getApp" href="https://learninggate.app/" target="_blank" rel="noopener">Get the app</a></div>
+    <p class="src" style="margin:8px 0 0">Free beta now: <a href="https://learninggate.app/" target="_blank" rel="noopener">Learning Gate website</a> · <a href="https://testflight.apple.com/join/ef1TUVPk" target="_blank" rel="noopener">iPad and iPhone (TestFlight)</a> · Google Play coming soon</p>
+   </div>
+  </div>
+  <div>
+   <div class="tablet"><img id="shotMain" class="shot" src="img/lg-home.webp" alt="Learning Gate home screen: the owl says Hi Amara, with Let's learn, stories, challenges and stars"></div>
+   <div class="thumbs" role="group" aria-label="More screens">
+    <button type="button" aria-pressed="true" data-src="img/lg-home.webp" data-alt="Learning Gate home screen"><img src="img/lg-home.webp" alt="" loading="lazy"><span>Home</span></button>
+    <button type="button" aria-pressed="false" data-src="img/lg-mood.webp" data-alt="Daily feelings check-in with six faces"><img src="img/lg-mood.webp" alt="" loading="lazy"><span>Feelings check-in</span></button>
+    <button type="button" aria-pressed="false" data-src="img/lg-quiz.webp" data-alt="A maths question with a number pad"><img src="img/lg-quiz.webp" alt="" loading="lazy"><span>Maths question</span></button>
+    <button type="button" aria-pressed="false" data-src="img/lg-challenges.webp" data-alt="Challenges screen with trophies and topic cards"><img src="img/lg-challenges.webp" alt="" loading="lazy"><span>Challenges</span></button>
+   </div>
+   <p class="cap">Real screens from the Learning Gate family app. “Amara” is a sample child with demo data.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band route" id="route">
+ <div class="wrap">
+  <h2>Delivered to the school gate</h2>
+  <p style="max-width:44em">No lab to build, no wiring, no devices left behind to break or go missing. The classroom arrives, teaches, and drives on to the next school.</p>
+  <div class="scene route-pic" id="routePic" role="img" aria-label="Illustration: the e-Campus truck pulls up beside a rural primary school, its side open to show tablets in cabinets, children walking towards it">
+   <svg viewBox="0 0 1200 470" preserveAspectRatio="xMidYMax slice">
+    <defs>
+     <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0f5a36"/><stop offset="1" stop-color="#7fb98f"/></linearGradient>
+     <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#c4612f"/><stop offset="1" stop-color="#9c3d16"/></linearGradient>
+     <g id="kid"><circle cx="0" cy="-58" r="11" fill="#5a3420"/><rect x="-12" y="-46" width="24" height="30" rx="8"/><rect x="-10" y="-18" width="8" height="20" fill="#3b2416"/><rect x="2" y="-18" width="8" height="20" fill="#3b2416"/></g>
+     <g id="dev"><rect x="0" y="0" width="34" height="46" rx="4" fill="#1b1f1d"/><rect x="3" y="4" width="28" height="36" rx="2" fill="#9ee0b4"/></g>
+    </defs>
+    <rect width="1200" height="470" fill="url(#sky)"/>
+    <circle cx="980" cy="110" r="58" fill="#f5b700"/>
+    <path d="M0 300 C140 230 260 250 360 270 C470 200 600 190 720 250 C820 210 880 200 960 230 L1030 205 L1110 230 C1150 240 1180 250 1200 255 L1200 470 L0 470Z" fill="#3f8a5b" opacity=".75"/>
+    <path d="M0 340 C200 300 380 320 560 330 C760 300 980 310 1200 320 L1200 470 L0 470Z" fill="#2f6f46"/>
+    <rect y="368" width="1200" height="102" fill="url(#ground)"/>
+    <path d="M0 470 L520 372 L700 372 L1200 470Z" fill="#d97a45" opacity=".45"/>
+    <!-- acacia -->
+    <rect x="128" y="250" width="14" height="125" fill="#3b2416"/>
+    <path d="M135 300 L100 260 M135 290 L175 255" stroke="#3b2416" stroke-width="9" stroke-linecap="round"/>
+    <ellipse cx="135" cy="248" rx="120" ry="26" fill="#1d4a2e"/><ellipse cx="150" cy="236" rx="80" ry="18" fill="#2c6a43"/>
+    <!-- school -->
+    <rect x="250" y="268" width="300" height="104" fill="#f1e3c8"/>
+    <rect x="250" y="268" width="300" height="12" fill="#d9c7a3"/>
+    <path d="M236 272 L400 224 L564 272Z" fill="#a9b4b8"/><path d="M400 224 L564 272 L400 272Z" fill="#8a979c"/>
+    <rect x="285" y="300" width="44" height="36" fill="#0f5a36"/><rect x="471" y="300" width="44" height="36" fill="#0f5a36"/>
+    <rect x="378" y="300" width="44" height="72" fill="#b5441b"/>
+    <text x="400" y="292" text-anchor="middle" font-family="Outfit" font-weight="700" font-size="13" fill="#3b2416">PRIMARY SCHOOL</text>
+    <!-- truck -->
+    <g id="truck">
+     <ellipse cx="830" cy="418" rx="250" ry="12" fill="#000" opacity=".22"/>
+     <rect x="610" y="236" width="380" height="166" rx="10" fill="#ffffff"/>
+     <rect x="610" y="236" width="380" height="20" rx="8" fill="#0f5a36"/>
+     <rect x="630" y="268" width="250" height="120" rx="6" fill="#7a5233"/>
+     <rect x="638" y="276" width="234" height="104" fill="#5b3b23"/>
+     <g id="row"><use href="#dev" x="646" y="282"/><use href="#dev" x="690" y="282"/><use href="#dev" x="734" y="282"/><use href="#dev" x="778" y="282"/><use href="#dev" x="822" y="282"/></g>
+     <use href="#row" y="50"/>
+     <text x="935" y="300" text-anchor="middle" font-family="Outfit" font-weight="800" font-size="20" fill="#0f5a36">e-Campus</text>
+     <text x="935" y="322" text-anchor="middle" font-family="Outfit" font-weight="500" font-size="12" fill="#4a5a51">learning for all</text>
+     <path d="M990 290 L1060 290 L1100 340 L1100 402 L990 402Z" fill="#f5b700"/>
+     <path d="M1002 300 L1054 300 L1086 340 L1002 340Z" fill="#cfe9f5"/>
+     <circle cx="690" cy="404" r="28" fill="#1b1f1d"/><circle cx="690" cy="404" r="11" fill="#a9b4b8"/>
+     <circle cx="1040" cy="404" r="28" fill="#1b1f1d"/><circle cx="1040" cy="404" r="11" fill="#a9b4b8"/>
+    </g>
+    <!-- children -->
+    <g fill="#f5b700"><use href="#kid" x="520" y="430"/></g>
+    <g fill="#ffffff"><use href="#kid" x="560" y="436" transform="translate(560 436) scale(.9) translate(-560 -436)"/></g>
+    <g fill="#b5441b"><use href="#kid" x="470" y="440"/></g>
+    <g fill="#0f5a36"><use href="#kid" x="420" y="446" transform="translate(420 446) scale(1.05) translate(-420 -446)"/></g>
+   </svg>
+  </div>
+  <ol class="legs">
+   <li><b>Charge and update</b><span>At the Nakuru base, every device is charged and given the latest Learning Gate lessons.</span></li>
+   <li><b>Load the cabinets</b><span>50 devices are locked into charging cabinets inside the van.</span></li>
+   <li><b>Drive the route</b><span>The van will follow a set route around ten primary schools, one school a day, so each school sees it every two weeks.</span></li>
+   <li><b>Teach and return</b><span>One 40-minute lesson per class, then every device comes home to recharge.</span></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band visit" id="visit">
+ <div class="wrap">
+  <h2>How a visit works: 40 minutes</h2>
+  <p style="max-width:44em">Every class, from Kindergarten to Grade 5, will get one lesson every two weeks, with the same simple rhythm every time.</p>
+  <div class="steps">
+   <div class="step"><div class="bar" style="flex:1;background:var(--earth)">10 min</div><h3>Welcome</h3><p>We introduce who we are and why we came: today, learning comes with a tablet in your hands and time that is yours.</p></div>
+   <div class="step"><div class="bar" style="flex:2;background:var(--green)">20 min</div><h3>10 questions</h3><p>Each child answers 10 questions in Learning Gate, matched to their own grade: reading, numbers and phonics at exactly their level.</p></div>
+   <div class="step"><div class="bar" style="flex:1;background:var(--sun);color:#1a1300">10 min</div><h3>Playtime</h3><p>Then the tablet is theirs to explore. For many children, these are the first ten minutes of their lives holding a device of their own.</p></div>
+  </div>
+  <p class="promise"><b>Keeping children safe:</b> every volunteer who works with children is background-checked, works alongside a teacher and is never alone with a child, and we never take or share photos of children without written permission from a parent or guardian. Learning Gate asks for a first name only and needs no account.</p>
+  <p class="promise"><b>No matter the score, every child gets their playtime.</b> Learning Gate motivates instead of punishing. Finishing is what we celebrate.</p>
+  <div class="try">
+   <div class="trylab">Try it: a Grade 1 question</div>
+   <h3>Which word starts with the same sound as “sun”?</h3>
+   <div class="opts" id="tryOpts"><button type="button" data-ok="1">Sock</button><button type="button">Apple</button><button type="button">Ball</button></div>
+   <p id="tryMsg" role="status"></p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="stories" style="padding-top:0">
+ <div class="wrap two" style="align-items:center">
+  <figure class="artfig"><img class="art" src="img/story-reading.jpg" loading="lazy" alt="Illustration: a teacher reads a picture book about elephants and giraffes to children sitting on a mat; one child holds a tablet showing a question mark"><figcaption>Illustration</figcaption></figure>
+  <div>
+   <h2>Stories, read aloud</h2>
+   <p>Learning Gate is not only questions on a screen. A teacher reads a real, physical book to the class, and then the app asks the children about what they just heard.</p>
+   <ul class="qs"><li>Who was the main character?</li><li>What happened in the story?</li><li>What did you understand?</li></ul>
+   <p>Listening becomes thinking. A familiar book, a familiar teacher, and a brand new way to show what you know.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="codekid" style="padding-top:0">
+ <div class="wrap">
+  <h2>Code Kid Academy materials</h2>
+  <p style="max-width:44em">Alongside Learning Gate, visits can include <a href="https://hinga92.github.io/CodeKids-academy/" target="_blank" rel="noopener">CodeKids Academy</a>, our free coding path that takes children from unplugged logic games to building their own apps in seven stages, mapped to the CSTA K–12 computer science standards.</p>
+  <div class="cards">
+   <div class="card"><h3>Unplugged logic games</h3><p>Sequencing, patterns and simple instructions children act out before they touch a screen, such as guiding a classmate through a floor maze with arrow cards.</p></div>
+   <div class="card"><h3>Block coding on tablets</h3><p>Drag-and-drop puzzles that move a character, building the idea of a program step by step, such as steering a character to a goal.</p></div>
+   <div class="card"><h3>STEM project kits</h3><p>Hands-on builds that connect the screen to the real world, once kits are donated, such as wiring an LED to light up.</p></div>
+  </div>
+  <div class="stem">
+   <div>
+    <h3>Give STEM materials</h3>
+    <p>Hands-on kits turn a tablet lesson into something children can build, test and hold. New or gently used, every item will travel in the van to all ten schools.</p>
+    <a class="btn y" href="#volunteer" id="stemBtn">Offer STEM materials</a>
+   </div>
+   <ul class="stemlist">
+    <li><b>Science sets</b><span>chemistry, magnets, simple machines</span></li>
+    <li><b>Arduino kits</b><span>starter boards, sensors, LEDs</span></li>
+    <li><b>Raspberry Pi</b><span>boards, cases, keyboards</span></li>
+    <li><b>STEM games</b><span>coding board games, logic puzzles</span></li>
+    <li><b>Charts and posters</b><span>alphabet, numbers, body, solar system</span></li>
+    <li><b>Science tools</b><span>magnifiers, microscopes, measuring sets</span></li>
+    <li><b>Books</b><span>picture books, readers, science books</span></li>
+    <li><b>Gifts and merchandise</b><span>gift cards, stickers, labels, prizes</span></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="stats" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>The gap we are closing</h2>
+  <div class="stats">
+   <div class="stat"><strong>≈2.16m</strong><p>people live in Nakuru County</p><div class="src">KNBS 2019 Census</div></div>
+   <div class="stat"><strong>≈23%</strong><p>of Kenyans aged 3 and over used the internet in 2019, far fewer in rural areas</p><div class="src">KNBS 2019 Census (13.7% in rural areas)</div></div>
+   <div class="stat"><strong>≈10%</strong><p>of Kenyans aged 3 and over used a computer in 2019</p><div class="src">KNBS 2019 Census</div></div>
+   <div class="stat"><strong>1,066</strong><p>public early-childhood (ECDE) centres in Nakuru County, where our pilot children start school</p><div class="src">Nakuru County Government, 2026</div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="impact">
+ <div class="wrap">
+  <h2>Projected beneficiaries</h2>
+  <p style="max-width:46em">Move the sliders to see how many children one van could reach. The defaults are our planning estimates, not commitments.</p>
+  <div class="calc">
+   <div class="ctl">
+    <label for="s1">Pilot schools on the route <output id="o1"></output></label><input id="s1" type="range" min="1" max="20" value="10">
+    <label for="s2">Classes per school (K–5 is six) <output id="o2"></output></label><input id="s2" type="range" min="1" max="12" value="6">
+    <label for="s3">Children per class (one device each up to 50) <output id="o3"></output></label><input id="s3" type="range" min="10" max="100" step="5" value="45">
+    <label for="s4">Visits per class each term <output id="o4"></output></label><input id="s4" type="range" min="1" max="14" value="6">
+   </div>
+   <div class="result">
+    <div>Different children reached in year one</div>
+    <strong id="reach">1,200</strong>
+    <div id="hours"></div>
+    <div class="dots" id="dots" aria-hidden="true"></div>
+    <div style="font-size:14px;margin-top:8px;color:#d4e8db">Each dot is 25 children.</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="wishlist" style="padding-top:0">
+ <div class="wrap">
+  <h2>Wish list</h2>
+  <p style="max-width:44em">What we have: the app, the K–5 materials, a volunteer founder and lead educator, and an Apple developer account. What we still need (costs are our estimates):</p>
+  <div class="wish">
+   <div class="card"><h3>50 learning devices</h3><p>iPads, Android tablets, Chromebooks, Kindles or laptops, new or gently used.</p><div class="cost">≈ $10,000–17,500</div></div>
+   <div class="card"><h3>The van</h3><p>A used van to start, a truck later, fitted with locking, charging cabinets and solar power.</p><div class="cost">≈ $15,000–40,000</div></div>
+   <div class="card"><h3>STEM project kits</h3><p>Robotics, circuits and building kits for hands-on Code Kid lessons.</p><div class="cost">≈ $2,500 for 25 kits</div></div>
+   <div class="card"><h3>Office space in Nakuru</h3><p>A small secure base to store, charge and update devices and park the truck.</p><div class="cost">≈ $3,000 a year</div></div>
+   <div class="card"><h3>Program manager</h3><p>A Kenya-based lead who prepares devices, plans routes and works with head teachers.</p><div class="cost">≈ $6,000 a year</div></div>
+   <div class="card"><h3>Volunteers</h3><p>Teachers, tech helpers, drivers, fundraisers and curriculum writers, in Kenya and remote.</p><div class="cost"><a href="#volunteer">Join below</a></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="band give-band" id="donate">
+ <div class="wrap two">
+  <div>
+   <h2>Support the pilot</h2>
+   <p class="lead"><b>Donations open soon.</b> We are setting up a proper way to receive gifts for the Nakuru pilot, and we will announce it here.</p>
+   <p>In the meantime, devices help just as much. If you are a school, a company, or a family with a tablet or laptop sitting in a drawer, new or gently used, it could be doing wonderful work in Kenya. Companies interested in sponsoring the van are warmly invited to talk to us.</p>
+  </div>
+  <div>
+   <div class="note" style="margin-top:0"><p style="margin:0 0 10px">Want to give devices, sponsor the van, or be told when donations open? Leave your details in the form below and tick “Donor or sponsor”.</p><a class="btn y" href="#volunteer" id="donorBtn">I want to help</a></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="volunteer">
+ <div class="wrap two">
+  <div>
+   <h2>Volunteer with us</h2>
+   <p class="lead">Help put the first truck on the road.</p>
+   <p>We need people in Nakuru and anywhere online. Volunteers who work with children are background-checked first. Tell us what you can do and Simon will be in touch.</p>
+   <ul class="ticks"><li>Teachers and teaching assistants in Nakuru County</li><li>Tech volunteers to set up and maintain devices</li><li>Curriculum writers adapting lessons to the CBC</li><li>Fundraisers, grant writers and sponsors</li><li>Drivers and logistics help</li></ul>
+  </div>
+  <form id="vform" novalidate>
+   <div class="row">
+    <div><label for="vname">Full name</label><input id="vname" required autocomplete="name"></div>
+    <div><label for="vemail">Email</label><input id="vemail" type="email" required autocomplete="email"></div>
+   </div>
+   <div class="row">
+    <div><label for="vphone">Phone or WhatsApp</label><input id="vphone" autocomplete="tel"></div>
+    <div><label for="vloc">Where are you based?</label><select id="vloc"><option>Nakuru County</option><option>Elsewhere in Kenya</option><option>United States</option><option>Other country</option></select></div>
+   </div>
+   <label>How would you like to help?</label>
+   <div class="chips" id="vroles">
+    <label><input type="checkbox" value="Teaching">Teaching</label>
+    <label><input type="checkbox" value="Tech support">Tech support</label>
+    <label><input type="checkbox" value="Curriculum">Curriculum</label>
+    <label><input type="checkbox" value="Fundraising">Fundraising</label>
+    <label><input type="checkbox" value="Driving / logistics">Driving / logistics</label>
+    <label><input type="checkbox" value="Donor or sponsor">Donor or sponsor</label>
+   </div>
+   <label for="vnote">Anything else?</label><textarea id="vnote" rows="3"></textarea>
+   <label class="hp" aria-hidden="true">Leave this empty<input id="vweb" tabindex="-1" autocomplete="off"></label>
+   <p class="src" style="margin-top:12px">We use your details only to contact you about Mobilized e-Campus. See our <a href="privacy.html">privacy notice</a>.</p>
+   <div class="btns" style="margin-top:12px"><button class="btn y" type="submit" id="vsend">Register as a volunteer</button></div>
+   <div id="vmsg" role="status"></div>
+  </form>
+ </div>
+</section>
+
+<section class="band" id="partners" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>Who is with us</h2>
+  <p style="max-width:46em">A small, committed team on both sides of the ocean, with a clear split of roles.</p>
+  <div class="pgrid">
+   <div class="pcard"><div class="prole">Operator in Kenya</div><h3>Kindred Spirit Hub</h3><p>Simon’s registered Kenyan company will run the van, employ the program manager, and work with schools and the county.</p></div>
+   <div class="pcard"><div class="prole">Community partner, Kenya</div><h3>Bahati Walemavu CBO</h3><p>A trusted volunteer team serving people with disabilities, including blindness. They help with publicity and volunteers, and run a small library with 5 computers.</p></div>
+   <div class="pcard" data-act><div class="prole">Partner, Cameroon</div><h3>ACT Academy</h3><p>A community-based organisation in Cameroon receiving Learning Gate free of charge, the first step towards reaching children beyond Kenya.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band cta">
+ <div class="wrap">
+  <div><h2>One van. Fifty tablets. Thousands of first lessons.</h2><p style="color:#e3f1e8">Help us launch the Nakuru County pilot.</p></div>
+  <div class="btns"><a class="btn y" href="#volunteer">Volunteer</a><a class="btn o" href="#donate">Support the pilot</a></div>
+ </div>
+</section>
+
+<footer class="band">
+ <div class="wrap">
+  <div><h3>Mobilized e-Campus</h3><p>Accessible e-learning technology for all. Pilot: Nakuru County, Kenya.<br>Powered by <a href="https://learninggate.app/" target="_blank" rel="noopener">Learning Gate</a>, the free K–5 learning app.</p></div>
+  <div><h3>Contact</h3><p>Simon Hinga, Founder and Lead Educator<br>California, USA<br><a href="mailto:hello@mobilizedecampus.org">hello@mobilizedecampus.org</a></p></div>
+  <div><h3>How we are run</h3><p>Run in Kenya by Kindred Spirit Hub, Simon’s registered Kenyan company. Online donations open soon.<br><a href="privacy.html">Privacy notice</a></p></div>
+ </div>
+</footer>
+
+<script src="config.js"></script>
+<script>
+{
+const C=window.ECAMPUS||{};
+const $=id=>document.getElementById(id);
+const fmt=n=>Math.round(n).toLocaleString('en-US');
+if(!C.showActAcademy)document.querySelectorAll('[data-act]').forEach(el=>el.hidden=true);
+const mb=$('menuBtn'),nl=$('navLinks');
+mb.addEventListener('click',()=>{const o=nl.classList.toggle('open');mb.setAttribute('aria-expanded',o);});
+nl.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nl.classList.remove('open');mb.setAttribute('aria-expanded','false');}));
+const calc=()=>{
+ const sch=+$('s1').value,ses=+$('s2').value,kids=+$('s3').value,vis=+$('s4').value;
+ $('o1').textContent=sch;$('o2').textContent=ses;$('o3').textContent=kids;$('o4').textContent=vis;
+ const reach=sch*ses*kids;
+ const hours=sch*ses*vis*3*40/60*kids;
+ $('reach').textContent=fmt(reach);
+ $('hours').textContent=fmt(hours)+' child-hours of learning a year (3 terms, one 40-minute lesson per class each visit)';
+ const n=Math.min(Math.round(reach/25),400);
+ $('dots').innerHTML=Array.from({length:n},(_,i)=>'<i'+(i%10==0?' class="k"':'')+'></i>').join('');
+};
+['s1','s2','s3','s4'].forEach(id=>$(id).addEventListener('input',calc));calc();
+document.querySelectorAll('.thumbs button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('.thumbs button').forEach(x=>x.setAttribute('aria-pressed','false'));
+ b.setAttribute('aria-pressed','true');$('shotMain').src=b.dataset.src;$('shotMain').alt=b.dataset.alt;
+}));
+document.querySelectorAll('#tryOpts button').forEach(b=>b.addEventListener('click',()=>{
+ document.querySelectorAll('#tryOpts button').forEach(x=>x.classList.remove('right','wrong'));
+ const ok=!!b.dataset.ok;b.classList.add(ok?'right':'wrong');
+ $('tryMsg').textContent=ok?'Yes! Sock and sun both start with “s”.':'Good try. Say “sun” slowly: s-s-sun. Which word starts the same way?';
+}));
+try{const rp=$('routePic');const io=new IntersectionObserver(es=>{if(es.some(e=>e.isIntersecting)){rp.classList.add('go');io.disconnect();}},{threshold:.35});io.observe(rp);}catch(e){$('routePic').classList.add('go');}
+const tick=(v,note)=>{const c=document.querySelector('#vroles input[value="'+v+'"]');if(c)c.checked=true;const n=$('vnote');if(n&&!n.value&&note)n.value=note;};
+$('stemBtn').addEventListener('click',()=>tick('Donor or sponsor','I would like to donate STEM materials: '));
+$('donorBtn').addEventListener('click',()=>tick('Donor or sponsor',''));
+const form=$('vform'),msg=$('vmsg'),btn=$('vsend');
+form.addEventListener('submit',e=>{
+ e.preventDefault();msg.className='';
+ if($('vweb').value){msg.textContent='Thank you!';form.reset();return;}
+ const name=$('vname').value.trim(),email=$('vemail').value.trim();
+ if(!name||!/^\S+@\S+\.\S+$/.test(email)){msg.className='err';msg.textContent='Please add your name and a valid email.';return;}
+ const data={site:'mobilizedecampus.org',kind:'Volunteer sign-up',page:location.href.split('#')[0],sent:new Date().toISOString(),
+  name,email,phone:$('vphone').value.trim(),based:$('vloc').value,
+  roles:[...document.querySelectorAll('#vroles input:checked')].map(x=>x.value).join(', '),message:$('vnote').value.trim().slice(0,2000)};
+ if(!C.formEndpoint){msg.className='err';msg.textContent='Sign-ups open very soon. Please email hello@mobilizedecampus.org meanwhile.';return;}
+ btn.disabled=true;btn.textContent='Sending…';
+ fetch(C.formEndpoint,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(data)})
+  .then(()=>{msg.className='ok';msg.textContent='Thank you, '+name+'. You are registered, and Simon will be in touch.';form.reset();})
+  .catch(()=>{msg.className='err';msg.textContent='Sorry, that did not send. Please check your connection and try again, or email hello@mobilizedecampus.org.';})
+  .then(()=>{btn.disabled=false;btn.textContent='Register as a volunteer';});
+});
+}
+</script>
+</body>
+</html>
