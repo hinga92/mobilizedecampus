@@ -180,6 +180,10 @@ nav .menu{display:none;background:transparent;color:#fff;border:2px solid rgba(2
 .artfig{margin:0;position:relative}.artfig figcaption{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.5);color:#fff;font-size:12px;padding:2px 10px;border-radius:999px}
 [data-act][hidden]{display:none!important}
 #vmsg.ok{color:var(--green)}#vmsg.err{color:var(--earth)}
+.askvan{margin-top:22px;display:grid;grid-template-columns:minmax(0,1.6fr) auto;gap:16px 28px;align-items:center;padding:22px 24px;border-radius:16px;background:var(--green);color:#fff}
+.askvan h3{font-size:clamp(22px,2.4vw,28px);margin-bottom:6px}
+.askvan p{color:#e3f1e8;margin:0}
+@media(max-width:760px){.askvan{grid-template-columns:minmax(0,1fr)}}
 .founder{background:var(--panel)}
 .fgrid{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:28px 48px;align-items:start}
 .fphoto{width:100%;max-width:260px;aspect-ratio:1;object-fit:cover;border-radius:24px;border:6px solid var(--field);box-shadow:0 10px 30px -14px rgba(0,0,0,.4)}
@@ -222,7 +226,7 @@ nav .menu{display:none;background:transparent;color:#fff;border:2px solid rgba(2
 </head>
 <body>
 
-<nav><div class="wrap"><b>Mobilized e-Campus</b><button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button><span class="links" id="navLinks"><a href="#story">Story</a><a href="#founder">Founder</a><a href="#route">The route</a><a href="#visit">A visit</a><a href="#app">Learning Gate</a><a href="#impact">Impact</a><a href="#wishlist">Wish list</a><a href="#partners">Partners</a><a href="#volunteer">Volunteer</a></span><a class="give" href="#volunteer">Get involved</a></div></nav>
+<nav><div class="wrap"><b>Mobilized e-Campus</b><button class="menu" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button><span class="links" id="navLinks"><a href="#story">Story</a><a href="#founder">Founder</a><a href="#route">The route</a><a href="#visit">A visit</a><a href="#app">Learning Gate</a><a href="#impact">Impact</a><a href="#wishlist">Wish list</a><a href="#partners">Partners</a><a href="#volunteer">Volunteer</a><a href="request-visit.html">Request a visit</a></span><a class="give" href="#volunteer">Get involved</a></div></nav>
 
 <header class="band hero">
  <div class="wrap">
@@ -419,6 +423,10 @@ nav .menu{display:none;background:transparent;color:#fff;border:2px solid rgba(2
    <div class="opts" id="tryOpts"><button type="button" data-ok="1">Sock</button><button type="button">Apple</button><button type="button">Ball</button></div>
    <p id="tryMsg" role="status"></p>
   </div>
+  <div class="askvan" id="request">
+   <div><h3>Want the van at your school?</h3><p>Schools, ECDE centres, libraries and community groups can ask us to visit for tablet lessons, free Learning Gate lessons, coding or teacher training, or to join the regular route.</p></div>
+   <a class="btn y" href="request-visit.html">Request a visit →</a>
+  </div>
  </div>
 </section>
 
@@ -614,14 +622,14 @@ nav .menu{display:none;background:transparent;color:#fff;border:2px solid rgba(2
 <section class="band cta">
  <div class="wrap">
   <div><h2>One van. Fifty tablets. Thousands of first lessons.</h2><p style="color:#e3f1e8">Help us launch the Nakuru County pilot.</p></div>
-  <div class="ctaside"><div class="btns"><a class="btn y" href="#volunteer">Volunteer</a><a class="btn o" href="#donate">Support the pilot</a></div><figure class="qr share light"><img src="img/qr/site.svg" alt="QR code linking to mobilizedecampus.org" width="120" height="120"><figcaption>Scan to share this page</figcaption></figure></div>
+  <div class="ctaside"><div class="btns"><a class="btn y" href="#volunteer">Volunteer</a><a class="btn o" href="#donate">Support the pilot</a><a class="btn o" href="request-visit.html">Request a visit</a></div><figure class="qr share light"><img src="img/qr/site.svg" alt="QR code linking to mobilizedecampus.org" width="120" height="120"><figcaption>Scan to share this page</figcaption></figure></div>
  </div>
 </section>
 
 <footer class="band">
  <div class="wrap">
   <div><h3>Mobilized e-Campus</h3><p>Accessible e-learning technology for all. Pilot: Nakuru County, Kenya.<br>Powered by <a href="https://learninggate.app/" target="_blank" rel="noopener">Learning Gate</a>, the free K–5 learning app.</p></div>
-  <div><h3>Contact</h3><p>Simon Hinga, Founder and Lead Educator<br>California, USA<br><a href="mailto:hello@mobilizedecampus.org">hello@mobilizedecampus.org</a></p></div>
+  <div><h3>Contact</h3><p>Simon Hinga, Founder and Lead Educator<br>California, USA<br><a href="mailto:hello@mobilizedecampus.org">hello@mobilizedecampus.org</a><br><a href="request-visit.html">Request a visit to your school</a></p></div>
   <div><h3>How we are run</h3><p>Run in Kenya by Kindred Spirit Hub, Simon’s registered Kenyan company. Give online on <a href="https://ko-fi.com/J3A52BNT30" target="_blank" rel="noopener">Ko-fi</a>.<br><a href="privacy.html">Privacy notice</a></p></div>
  </div>
 </footer>
